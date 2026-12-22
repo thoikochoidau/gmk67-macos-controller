@@ -1,0 +1,10 @@
+# Swift Package Manager / build output
+.build/
+.swiftpm/
+DerivedData/
+
+# Assembled app bundle (produced by ./build-app.sh)
+GMK67.app/
+
+# macOS
+.DS_Store
