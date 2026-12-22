@@ -7,15 +7,31 @@ per-key RGB, and key remapping** — no Windows vendor driver needed.
 It is a tiny Swift/AppKit agent (no Dock icon, no Electron), lives in the menu
 bar, and can start at login and re-apply your saved look automatically.
 
-## Build & install
+## Download (prebuilt)
+
+Grab **`GMK67.dmg`** from the [latest release](../../releases/latest), open it,
+and **drag GMK67 onto the Applications folder**.
+
+The app is self-signed (not notarized), so the first time you open it Gatekeeper
+will complain. Either **right-click the app ▸ Open ▸ Open**, or clear the
+quarantine flag once:
 
 ```bash
-./build-app.sh
-open GMK67.app
+xattr -dr com.apple.quarantine /Applications/GMK67.app
 ```
 
-To keep it around, move `GMK67.app` to `/Applications`. Then open it and, in the
-**Device** tab, turn on **Start at login**.
+Then open it and, in the **Device** tab, grant Input Monitoring and turn on
+**Start at login**.
+
+## Build from source
+
+```bash
+./build-app.sh      # builds and signs GMK67.app
+open GMK67.app
+./make-dmg.sh       # optional: package GMK67.dmg
+```
+
+To keep it around, move `GMK67.app` to `/Applications`.
 
 ## First-run permission (required)
 
@@ -73,3 +89,8 @@ community's reverse-engineering of the vendor driver:
 - [snailb1007/MonKey](https://github.com/snailb1007/MonKey) — native-HID access notes for the same `05ac:024f` family.
 
 Not affiliated with Zuoya. Use at your own risk.
+
+## License
+
+[GPL-3.0](LICENSE) — this project builds on the GPL-3.0 reverse-engineering in
+bitten-security/zuoya-gmk67.

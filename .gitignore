@@ -6,5 +6,8 @@ DerivedData/
 # Assembled app bundle (produced by ./build-app.sh)
 GMK67.app/
 
+# Disk image (produced by ./make-dmg.sh; distributed via GitHub Releases)
+GMK67.dmg
+
 # macOS
 .DS_Store
