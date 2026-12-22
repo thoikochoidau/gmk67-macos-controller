@@ -9,5 +9,8 @@ GMK67.app/
 # Disk image (produced by ./make-dmg.sh; distributed via GitHub Releases)
 GMK67.dmg
 
+# Icon build scratch (produced by ./assets/build-icon.sh)
+assets/AppIcon.iconset/
+
 # macOS
 .DS_Store

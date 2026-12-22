@@ -1,5 +1,9 @@
 # GMK67 — macOS menu-bar controller
 
+<p align="center">
+  <img src="assets/icon.png" width="140" alt="GMK67 app icon — a keyboard inside an apple silhouette">
+</p>
+
 A lightweight native menu-bar app to configure the **Zuoya GMK67** keyboard
 (USB `05ac:024f`, hfd.cn / HFD801 firmware) on macOS: **RGB lighting effects,
 per-key RGB, and key remapping** — no Windows vendor driver needed.
